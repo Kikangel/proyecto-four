@@ -16,7 +16,7 @@ El programa supone que se escribe al menos un alumno y solo números enteros.
 `python main.py`
 
 ## Video
-[ENLACE]
+[https://youtu.be/TMEPfSaxzqY]
 
 ## Declaración de uso de IA
 Declaro que he utilizado herramientas de IA (Claude, de Anthropic) para elegir el proyecto y generar el código y el borrador de este README. Todo el contenido ha sido verificado y adaptado por mi cuenta. Adjunto los prompts utilizados como evidencia.
